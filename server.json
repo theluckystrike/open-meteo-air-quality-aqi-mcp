@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/open-meteo-air-quality-aqi-mcp",
+  "title": "Open-Meteo Air Quality AQI MCP",
+  "description": "Real-time US and European AQI, PM2.5, PM10, NO2, ozone, pollen, and UV index forecasts worldwide.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/theluckystrike/open-meteo-air-quality-aqi-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/open-meteo-air-quality-aqi-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://open-meteo-air-quality-aqi-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
